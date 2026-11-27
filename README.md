@@ -6,8 +6,6 @@
 
 Static admin template built with plain HTML5, vanilla JavaScript and MaterializeCSS 2 (Material Design). There is no JavaScript framework and no runtime build step: the 25 pages at the project root link a stylesheet compiled from SCSS (`assets/css/app.css`, committed to the repo) and a few small scripts that inject the layout, keep UI state in localStorage and translate the interface. Materialize's JS comes from the jsDelivr CDN and is initialized by `assets/js/materialize-init.js`. Each page is a self-contained `.html` file, so the markup can be dropped into any backend (PHP, Rails, Django, .NET, Node).
 
-Live preview: https://template.dev.br/preview/materialize-admin-html/
-
 ## Pages included
 
 All 25 pages live at the project root.
@@ -138,11 +136,14 @@ The interface text ships in Portuguese and can switch to English or Spanish. `as
 
 ## Related templates
 
-This is the static HTML edition of the Materialize Admin family. The same 25 screens exist for React 19, Vue 3, Angular 19 and Laravel 11, sharing one design system. The full catalog, free and paid, is at https://template.dev.br.
+This template also exists in 4 other stacks, with the same screens and visual identity. All of them are free:
 
-## Support this project
+- React 19: https://github.com/danilo62x/materialize-admin-react
+- Vue 3: https://github.com/danilo62x/materialize-admin-vue3
+- Angular 19: https://github.com/danilo62x/materialize-admin-angular
+- Laravel 11: https://github.com/danilo62x/materialize-admin-laravel
 
-This template is free under the MIT license. If it saves you time, you can support development with a donation of any amount at https://template.dev.br/doar?template=materialize-admin-html.
+More free templates (admin dashboards, vertical systems and Flutter apps): https://github.com/danilo62x?tab=repositories
 
 ## License
 
